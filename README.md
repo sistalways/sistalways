@@ -28,7 +28,7 @@ A Windows Server 2022 domain controller and Ubuntu hosts on AWS, monitored by Sp
 - **Hardening:** Active Directory domain controller with Group Policy lockout and logon banner
 
 ### [Blue Team Writeups](https://github.com/sistalways/blue-team-writeups)
-Investigations written up with a timeline, IOCs, ATT&CK mapping, and a verdict.
+Investigation writeups from simulated scenarios and real malware traffic captures, each documenting the IOCs and MITRE ATT&CK mapping behind its findings.
 
 - **Wireshark PCAP analysis:** verified a NetSupport RAT infection from a packet capture and decoded its 3-stage PowerShell and Python loader ([writeup](https://github.com/sistalways/blue-team-writeups/blob/main/wireshark-pcap-analysis/netsupport-rat-lucky-turkey/writeup.md))
 - **Alert triage and threat hunting:** phishing and credential-abuse cases in Splunk, hypothesis-driven hunts
@@ -38,7 +38,7 @@ Investigations written up with a timeline, IOCs, ATT&CK mapping, and a verdict.
 ### More projects
 | Project | What it is |
 |---|---|
-| [linux-health-check](https://github.com/sistalways/linux-health-check) | Cron-scheduled Bash check that alerts when the Wazuh agent stops, disks fill, or CPU spikes |
+| [linux-health-check](https://github.com/sistalways/linux-health-check) | Cron-scheduled Bash check that logs a timestamped WARNING when the Wazuh agent or a core service stops, or when disk, memory, or CPU crosses a threshold |
 | [security-scanner](https://github.com/sistalways/security-scanner) | Python CLI that uses Google Gemini to review source code for security issues (learning project) |
 | [RecipeUpgrader](https://github.com/sistalways/RecipeUpgrader) | Nebius x NVIDIA hackathon app that rewrites recipes to hit calorie and protein goals |
 
